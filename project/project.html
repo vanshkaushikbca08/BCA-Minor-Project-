@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shankar Hospital and Trauma Centre</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: url('bg.jpeg') no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+      text-align: center;
+      transition: background 1s ease-in-out;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background-color: rgba(0, 51, 102, 0.9);
+      padding: 15px 40px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    }
+
+    header img {
+      height: 60px;
+      border-radius: 10px;
+    }
+
+    header h1 {
+      flex-grow: 1;
+      font-size: 28px;
+      margin: 0;
+    }
+
+    nav {
+      background-color: rgba(0, 77, 153, 0.9);
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      padding: 12px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 16px;
+      transition: color 0.3s;
+      cursor: pointer;
+    }
+
+    nav a:hover {
+      color: #ffd966;
+    }
+
+    section {
+      display: none;
+      padding: 40px;
+      background-color: rgba(0, 0, 0, 0.6);
+      margin: 40px auto;
+      width: 80%;
+      border-radius: 12px;
+      animation: fadeIn 0.8s ease-in-out;
+    }
+
+    section.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      color: #fff;
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 10px;
+    }
+
+    th {
+      background-color: rgba(255, 255, 255, 0.2);
+    }
+
+    .footer {
+      background-color: rgba(0, 51, 102, 0.9);
+      color: white;
+      padding: 15px;
+      margin-top: 40px;
+    }
+
+    button {
+      background-color: #ffd966;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #ffcc00;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="logo.jpeg" alt="Hospital Logo">
+    <h1>Shankar Hospital and Trauma Centre</h1>
+    <div>
+      📞 7900XXX788 <br> 📍 Ghaziabad <br> 🌐www.shankarhospital.org <br> 📧shankarhospital@gmail.com<br> 🚑 24x7
+    </div>
+  </header>
+
+  <nav>
+    <a onclick="showSection('home')">Home</a>
+    <a onclick="showSection('about')">About Us</a>
+    <a onclick="showSection('doctors')">Doctors</a>
+    <a onclick="showSection('services')">Services</a>
+    <a onclick="showSection('billing')">Billing</a>
+    <a onclick="showSection('appointment')">Appointment</a>
+    <a onclick="showSection('contact')">Contact</a>
+  </nav>
+
+  <section id="home" class="active">
+    <h2>Welcome to Shankar Hospital & Trauma Centre</h2>
+    <p>Providing trusted, quality healthcare with advanced medical technology and compassionate care.</p>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>Shankar Hospital is a leading healthcare institution in Ghaziabad, offering multi-speciality treatments with modern infrastructure, a 24x7 trauma unit, and experienced medical professionals.</p>
+    <p>We are dedicated to providing patient-centered care, combining technology and humanity for healing and hope.</p>
+  </section>
+  <section id="doctors">
+  <h2>Our Expert Doctors</h2>
+  <table>
+    <tr><th>Doctor</th><th>Specialization</th><th>Contact</th></tr>
+    <tr>
+      <td>
+        <img src="D1.jpg" alt="Dr. R.K. Sharma" style="height:50px; width:50px; border-radius:50%; vertical-align:middle; margin-right:10px;">
+        Dr. R.K. Sharma
+      </td>
+      <td>Cardiologist</td>
+      <td>9876XXXX12</td>
+    </tr>
+    <tr>
+      <td>
+        <img src="D2.jpg" alt="Dr. Neha Gupta" style="height:50px; width:50px; border-radius:50%; vertical-align:middle; margin-right:10px;">
+        Dr. Neha Gupta
+      </td>
+      <td>Gynecologist</td>
+      <td>9876XXXX34</td>
+    </tr>
+    <tr>
+      <td>
+        <img src="D3.jpg" alt="Dr. Vivek Singh" style="height:50px; width:50px; border-radius:50%; vertical-align:middle; margin-right:10px;">
+        Dr. Vivek Singh
+      </td>
+      <td>Orthopedic</td>
+      <td>9876XXXX56</td>
+    </tr>
+    <tr>
+      <td>
+        <img src="D4.jpg" alt="Dr. A.K. Verma" style="height:50px; width:50px; border-radius:50%; vertical-align:middle; margin-right:10px;">
+        Dr.R.Kamboj 
+      </td>
+      <td>Neurologist</td>
+      <td>9876XXXX78</td>
+    </tr>
+  </table>
+</section>
+
+
+  
+
+  <section id="services">
+    <h2>Our Services & Specialties</h2>
+    <p>24x7 Emergency | ICU & Trauma Care | Orthopedic | Gynecology | Neurology | Cardiology | Pediatrics | Pathology | Radiology</p>
+    <h3>Room Rents</h3>
+    <table>
+      <tr><th>Room Type</th><th>Charges (₹/Day)</th></tr>
+      <tr><td>General Ward</td><td>800</td></tr>
+      <tr><td>Private Room</td><td>1500</td></tr>
+      <tr><td>Deluxe Room</td><td>2500</td></tr>
+    </table>
+    <h3>Lab Tests</h3>
+    <table>
+      <tr><th>Test</th><th>Price (₹)</th></tr>
+      <tr><td>Blood Test</td><td>250</td></tr>
+      <tr><td>X-Ray</td><td>300</td></tr>
+      <tr><td>MRI</td><td>2500</td></tr>
+      <tr><td>CT Scan</td><td>2000</td></tr>
+    </table>
+  </section>
+
+  <section id="billing">
+    <h2>Billing & TPA Services</h2>
+    <p>We offer cashless facilities with multiple insurance partners.</p>
+    <table>
+      <tr><th>TPA / Insurance Partner</th><th>Coverage</th></tr>
+      <tr><td>Star Health Insurance</td><td>Cashless upto ₹5 Lakh</td></tr>
+      <tr><td>HDFC Ergo</td><td>Cashless upto ₹3 Lakh</td></tr>
+      <tr><td>Care Health</td><td>Reimbursement Facility</td></tr>
+    </table>
+  </section>
+
+  <section id="appointment">
+    <h2>Book an Appointment</h2>
+    <form>
+      <label>Patient Name:</label><br>
+      <input type="text" required><br><br>
+      <label>Select Doctor:</label><br>
+      <select required>
+        <option>Dr. R.K. Sharma</option>
+        <option>Dr. Neha Gupta</option>
+        <option>Dr. Vivek Singh</option>
+        <option>Dr. A.K. Verma</option>
+      </select><br><br>
+      <label>Date:</label><br>
+      <input type="date" required><br><br>
+      <button type="submit">Book Appointment</button>
+    </form>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>📍 Shankar Hospital, Ghaziabad<br>📞 +91 7900XXX788<br>✉️ info@shankarhospital.com<br>🌐 WWW.ShankarHospital.org</p>
+  </section>
+
+  <div class="footer">
+    © 2025 Shankar Hospital and Trauma Centre | All Rights Reserved
+  </div>
+
+  <script>
+    function showSection(sectionId) {
+      document.querySelectorAll("section").forEach(sec => sec.classList.remove("active"));
+      document.getElementById(sectionId).classList.add("active");
+    }
+  </script>
+</body>
+</html>
